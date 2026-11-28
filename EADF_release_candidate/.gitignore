@@ -1,0 +1,9 @@
+data/
+*.pt
+*.pth
+*.bin
+*.safetensors
+.env
+__pycache__/
+.ipynb_checkpoints/
+EADF_restricted_local/

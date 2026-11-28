@@ -1,0 +1,15 @@
+dataset,task,label,n
+twitter15,four_class,unverified,374
+twitter15,four_class,non-rumor,374
+twitter15,four_class,true,372
+twitter15,four_class,false,370
+twitter15,rumor_only,unverified,374
+twitter15,rumor_only,true,372
+twitter15,rumor_only,false,370
+twitter16,four_class,true,207
+twitter16,four_class,false,205
+twitter16,four_class,non-rumor,205
+twitter16,four_class,unverified,201
+twitter16,rumor_only,true,207
+twitter16,rumor_only,false,205
+twitter16,rumor_only,unverified,201

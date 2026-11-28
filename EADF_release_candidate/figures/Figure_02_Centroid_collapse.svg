@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="575.28pt" height="161.424pt" viewBox="0 0 575.28 161.424" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-28T09:21:03.015260</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 161.424 
+L 575.28 161.424 
+L 575.28 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 19.242 141.696 
+L 171.018 141.696 
+Q 176.04 141.696 176.04 136.7064 
+L 176.04 30.2616 
+Q 176.04 25.272 171.018 25.272 
+L 19.242 25.272 
+Q 14.22 25.272 14.22 30.2616 
+L 14.22 136.7064 
+Q 14.22 141.696 19.242 141.696 
+z
+" clip-path="url(#pac4b74bbd6)" style="fill: #f5f7f9; stroke: #305a86; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 211.752 141.696 
+L 363.528 141.696 
+Q 368.55 141.696 368.55 136.7064 
+L 368.55 30.2616 
+Q 368.55 25.272 363.528 25.272 
+L 211.752 25.272 
+Q 206.73 25.272 206.73 30.2616 
+L 206.73 136.7064 
+Q 206.73 141.696 211.752 141.696 
+z
+" clip-path="url(#pac4b74bbd6)" style="fill: #f5f7f9; stroke: #287d78; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 404.262 141.696 
+L 556.038 141.696 
+Q 561.06 141.696 561.06 136.7064 
+L 561.06 30.2616 
+Q 561.06 25.272 556.038 25.272 
+L 404.262 25.272 
+Q 399.24 25.272 399.24 30.2616 
+L 399.24 136.7064 
+Q 399.24 141.696 404.262 141.696 
+z
+" clip-path="url(#pac4b74bbd6)" style="fill: #f5f7f9; stroke: #c48b48; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 180.827684 83.484 
+Q 192.220857 83.484 202.160586 83.484 
+" clip-path="url(#pac4b74bbd6)" style="fill: none; stroke: #626c78; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 196.560586 80.684 
+L 202.160586 83.484 
+L 196.560586 86.284 
+z
+" clip-path="url(#pac4b74bbd6)" style="fill: #626c78; stroke: #626c78; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 373.337684 83.484 
+Q 384.730857 83.484 394.670586 83.484 
+" clip-path="url(#pac4b74bbd6)" style="fill: none; stroke: #626c78; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 389.070586 80.684 
+L 394.670586 83.484 
+L 389.070586 86.284 
+z
+" clip-path="url(#pac4b74bbd6)" style="fill: #626c78; stroke: #626c78; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #305a86" x="95.13" y="48.5568" transform="rotate(-0 95.13 48.5568)">Group-pure labels</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="95.13" y="75.168" transform="rotate(-0 95.13 75.168)">Y = f(G)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="95.13" y="96.7896" transform="rotate(-0 95.13 96.7896)">Each class mean is a mixture</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="95.13" y="118.4112" transform="rotate(-0 95.13 118.4112)">of group means.</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #287d78" x="287.64" y="48.5568" transform="rotate(-0 287.64 48.5568)">Complete mean erasure</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="287.64" y="75.168" transform="rotate(-0 287.64 75.168)">E[T(X) | G = g] = c</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="287.64" y="96.7896" transform="rotate(-0 287.64 96.7896)">All training group means</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="287.64" y="118.4112" transform="rotate(-0 287.64 118.4112)">become equal.</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c48b48" x="480.15" y="48.5568" transform="rotate(-0 480.15 48.5568)">Linear decision collapse</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="480.15" y="75.168" transform="rotate(-0 480.15 75.168)">E[T(X) | Y = y] = c</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="480.15" y="96.7896" transform="rotate(-0 480.15 96.7896)">L2-regularized softmax fits</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="480.15" y="118.4112" transform="rotate(-0 480.15 118.4112)">class priors at its optimum.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pac4b74bbd6">
+   <rect x="8.64" y="8.64" width="558" height="144.144"/>
+  </clipPath>
+ </defs>
+</svg>

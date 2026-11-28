@@ -1,0 +1,4 @@
+dataset_a,dataset_b,n_a,n_b,shared_ids,shared_normalized_texts,a_records_with_shared_text,b_records_with_shared_text,comparison_complete
+twitter15,twitter16,1490,818,169,170,177,181,True
+twitter15,PHEME,1490,2402,144,45,45,45,True
+twitter16,PHEME,818,2402,129,36,36,37,True
