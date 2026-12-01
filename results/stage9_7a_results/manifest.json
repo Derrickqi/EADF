@@ -1,0 +1,16 @@
+{
+  "stage": "9.7A",
+  "model": "/root/autodl-tmp/roberta_base",
+  "torch": "2.8.0+cu128",
+  "sklearn": "1.9.0",
+  "numpy": "2.3.2",
+  "python": "3.12.3",
+  "device": "cuda",
+  "canonical": "fresh FP32 extraction/storage, StandardScaler training only, float64 readout",
+  "notes": [
+    "Legacy cache was extracted with AMP and stored FP16; fresh FP16 storage isolates storage quantization only.",
+    "Historical random CV is not duplicate-blocked.",
+    "Canonical fixed-C results replace only corresponding fixed-C comparisons, not nested tuning or reply/structure results.",
+    "BERTweet historical results are unchanged."
+  ]
+}

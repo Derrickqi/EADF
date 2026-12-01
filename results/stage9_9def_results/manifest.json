@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "features": {
+      "roberta": "1b8674f0fc5165f6c79d8affccf36335c93e500209e173c0d67a4d4e8ec17ff9",
+      "bertweet": "3f835c00168e25c135bd68f4ac187a4054b465a77250de6250607715b666d067"
+    },
+    "splits": "444ce5f30183ed6dc9fec41bf8563f2eb8e62f3169099830a6c1ea6028ad2e56",
+    "historical": "42017b4b11c20e2514285a8c5eebf81b0db7ee201128394378abe5924b67670f",
+    "code": "417a1eff0a806ea2b95ba34a73c118178c15be2b7d1a11bd75b74305ea152b80",
+    "seeds": [
+      99001,
+      99002,
+      99003,
+      99004,
+      99005,
+      99006,
+      99007,
+      99008,
+      99009,
+      99010
+    ],
+    "workers": 2,
+    "threads": 4,
+    "versions": {
+      "numpy": "2.3.2",
+      "scikit-learn": "1.9.0",
+      "torch": "2.8.0+cu128",
+      "transformers": "5.15.0",
+      "concept-erasure": "0.2.1",
+      "joblib": "1.5.3",
+      "scipy": "1.18.0",
+      "pandas": "3.0.5"
+    },
+    "pools": [
+      {
+        "internal_api": "openblas",
+        "version": "0.3.30",
+        "architecture": "SkylakeX",
+        "threading_layer": "pthreads"
+      },
+      {
+        "internal_api": "openblas",
+        "version": "0.3.31.dev",
+        "architecture": "SkylakeX",
+        "threading_layer": "pthreads"
+      },
+      {
+        "internal_api": "openmp",
+        "version": null,
+        "architecture": null,
+        "threading_layer": null
+      },
+      {
+        "internal_api": "openmp",
+        "version": null,
+        "architecture": null,
+        "threading_layer": null
+      }
+    ]
+  },
+  "limitations": [
+    "Ten training-label permutations are descriptive; no significance or equivalence claim.",
+    "Equal-size group shuffle preserves class counts but may have restricted exchangeability; report changed fractions.",
+    "Group probes evaluate seen groups only; decodability does not establish causal reliance.",
+    "Official default and unregularized configurations use different tolerances from NumPy; representative 12 folds only.",
+    "Fixed initialization 42 is paired to historical predictions; five-init results remain in Stage 9.7BC."
+  ]
+}

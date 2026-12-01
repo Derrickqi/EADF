@@ -1,0 +1,42 @@
+{
+  "stage": "9.7BC",
+  "split_seeds": [
+    42,
+    52,
+    62,
+    72,
+    82
+  ],
+  "init_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "models": [
+    "roberta",
+    "bertweet"
+  ],
+  "versions": {
+    "numpy": "2.3.2",
+    "sklearn": "1.9.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "5.15.0"
+  },
+  "limitations": [
+    "Fixed CIKM collection source does not exclude latent shortcuts.",
+    "Joint linear constraints may be redundant because source is determined by group.",
+    "Probe performance does not establish absence of nonlinear source information.",
+    "Repeated seeds share data.",
+    "No hyperparameter tuning.",
+    "Historical prediction differences are recorded, not suppressed."
+  ],
+  "optimization": {
+    "workers": 2,
+    "blas_threads": 4,
+    "checkpoint_fingerprint": "802de9c15370e4478e11283c6ce23e39e1567b85efb63fe919d7e3f321ec20c3",
+    "shared_covariance": true,
+    "backend": "CPU sklearn/NumPy"
+  }
+}

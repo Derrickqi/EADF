@@ -1,0 +1,16 @@
+# Functional dependencies, not a tested lockfile. Install PyTorch separately for your CUDA runtime.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+joblib
+threadpoolctl
+tqdm
+transformers
+huggingface-hub
+emoji==0.6.0
+nltk
+concept-erasure==0.2.1
+nbformat
+jupyterlab

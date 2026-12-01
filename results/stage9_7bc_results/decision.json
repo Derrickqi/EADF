@@ -1,0 +1,8 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "fits": 19200,
+  "predictions": 4156800,
+  "geometry": 1800,
+  "historical_replay_min": 1.0,
+  "convergence_warnings": 14
+}

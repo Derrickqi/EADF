@@ -1,0 +1,9 @@
+{
+  "twitter": "/root/autodl-tmp/experiment_results/full_model_v3/stage9_7bc_provenance_initialization_optimized/stage9_7bc_results.zip",
+  "pheme": "/root/autodl-tmp/experiment_results/full_model_v3/stage9_7a_unified_pheme/stage9_7a_results.zip",
+  "out": "/root/autodl-tmp/experiment_results/full_model_v3/stage9_9_chance_calibration",
+  "repeats": 1000,
+  "bootstrap": 2000,
+  "seed": 9901,
+  "full": false
+}

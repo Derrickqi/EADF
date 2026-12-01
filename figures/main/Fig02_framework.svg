@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="101.25mm" viewBox="0 0 960 540" role="img" aria-labelledby="eadf-title eadf-desc"><title id="eadf-title">Entanglement-aware diagnostic framework</title><desc id="eadf-desc">Benchmark audit and controlled erasure lead to complete and partial entanglement diagnostics, nonlinear readouts and protocol-specific chance-aware assessment.</desc><defs><marker id="eadf-arrow" markerWidth="8" markerHeight="7" refX="7" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 3.5 L0 7 Z" fill="#526675"/></marker></defs>
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="32" y="24" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#526675" text-anchor="start">01</text>
+<text x="64" y="24" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#526675" text-anchor="start">BENCHMARK &amp; INTERVENTION</text>
+<path d="M32 33 H928" stroke="#D7E0E5" stroke-width="1"/>
+<text x="32" y="196" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#526675" text-anchor="start">02</text>
+<text x="64" y="196" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#526675" text-anchor="start">ENTANGLEMENT DIAGNOSTICS</text>
+<path d="M32 205 H928" stroke="#D7E0E5" stroke-width="1"/>
+<text x="32" y="360" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#526675" text-anchor="start">03</text>
+<text x="64" y="360" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#526675" text-anchor="start">CHANCE-AWARE EVALUATION</text>
+<path d="M32 369 H928" stroke="#D7E0E5" stroke-width="1"/>
+<g id="connectors">
+<path d="M304 90 H344" fill="none" stroke="#526675" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#eadf-arrow)"/>
+<path d="M616 90 H656" fill="none" stroke="#526675" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#eadf-arrow)"/>
+<path d="M724 132 V148 Q724 156 716 156 H240 Q232 156 232 164 V208" fill="none" stroke="#526675" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#eadf-arrow)"/>
+<path d="M860 132 V168 Q860 176 852 176 H736 Q728 176 728 184 V208" fill="none" stroke="#526675" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#eadf-arrow)"/>
+<path d="M232 304 V372" fill="none" stroke="#526675" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#eadf-arrow)"/>
+<path d="M728 304 V372" fill="none" stroke="#526675" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#eadf-arrow)"/>
+<path d="M432 414 H528" fill="none" stroke="#526675" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#eadf-arrow)"/>
+</g>
+<g id="benchmark-audit">
+<rect x="32" y="48" width="272" height="84" rx="8" fill="#EAF1F6" stroke="#8599A7" stroke-width="1.5"/>
+<text x="52" y="77" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#24384A" text-anchor="start">Benchmark audit</text>
+<text x="52" y="101" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#526675" text-anchor="start">Group, label, provenance</text>
+</g>
+<g id="frozen-representations">
+<rect x="344" y="48" width="272" height="84" rx="8" fill="#EAF1F6" stroke="#8599A7" stroke-width="1.5"/>
+<text x="364" y="77" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#24384A" text-anchor="start">Frozen representations</text>
+<text x="364" y="101" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#526675" text-anchor="start">Train-fold standardization</text>
+</g>
+<g id="controlled-erasure">
+<rect x="656" y="48" width="272" height="84" rx="8" fill="#EAF1F6" stroke="#8599A7" stroke-width="1.5"/>
+<text x="676" y="77" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#24384A" text-anchor="start">Controlled erasure</text>
+<text x="676" y="101" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#526675" text-anchor="start">Rank-matched controls</text>
+</g>
+<g id="complete-entanglement">
+<rect x="32" y="208" width="400" height="96" rx="8" fill="#F7EDE8" stroke="#B77865" stroke-width="1.5"/>
+<text x="52" y="237" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#A14D35" text-anchor="start">Complete entanglement</text>
+<text x="52" y="261" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#526675" text-anchor="start">Verify centroid equality</text>
+<text x="52" y="281" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#526675" text-anchor="start">Prior-only LR if condition holds</text>
+</g>
+<g id="partial-entanglement">
+<rect x="528" y="208" width="400" height="96" rx="8" fill="#F2F4F5" stroke="#8599A7" stroke-width="1.5"/>
+<text x="548" y="237" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#24384A" text-anchor="start">Partial entanglement</text>
+<text x="548" y="261" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#526675" text-anchor="start">Retained label geometry</text>
+<text x="548" y="281" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#526675" text-anchor="start">Metric-dependent utility</text>
+</g>
+<g id="nonlinear-readouts">
+<rect x="32" y="372" width="400" height="84" rx="8" fill="#E9F2EF" stroke="#7F9D92" stroke-width="1.5"/>
+<text x="52" y="401" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#24384A" text-anchor="start">Nonlinear readouts</text>
+<text x="52" y="425" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#526675" text-anchor="start">Chance controls and label shuffles</text>
+</g>
+<g id="protocol-assessment">
+<rect x="528" y="372" width="400" height="84" rx="8" fill="#E9F2EF" stroke="#7F9D92" stroke-width="1.5"/>
+<text x="548" y="401" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#24384A" text-anchor="start">Protocol-specific assessment</text>
+<text x="548" y="425" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#526675" text-anchor="start">Group bootstrap and identity probes</text>
+</g>
+<g id="interpretation">
+<rect x="32" y="480" width="896" height="44" rx="6" fill="#24384A" stroke="none" stroke-width="1.5"/>
+<text x="480" y="498" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#DCE7EF" text-anchor="middle">DISTINGUISH THREE LEVELS OF PREDICTION</text>
+<text x="480" y="516" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Nonconstant  ≠  Above-chance  ≠  Transferable</text>
+</g></svg>

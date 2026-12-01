@@ -1,0 +1,55 @@
+{
+  "identity": {
+    "features": {
+      "roberta": "1b8674f0fc5165f6c79d8affccf36335c93e500209e173c0d67a4d4e8ec17ff9",
+      "bertweet": "3f835c00168e25c135bd68f4ac187a4054b465a77250de6250607715b666d067"
+    },
+    "splits": "444ce5f30183ed6dc9fec41bf8563f2eb8e62f3169099830a6c1ea6028ad2e56",
+    "historical": "42563d58c606d38f05639a733b8b2aa43acbeb1124219ed96d2afe7cfc6b1b4d",
+    "max_iter": 1000,
+    "workers": 2,
+    "threads": 4,
+    "versions": {
+      "numpy": "2.3.2",
+      "scikit-learn": "1.9.0",
+      "torch": "2.8.0+cu128",
+      "transformers": "5.15.0",
+      "joblib": "1.5.3",
+      "scipy": "1.18.0",
+      "pandas": "3.0.5"
+    },
+    "code": "802f10c4f86f1fd9f2187861c2e769f250c220c6f12743f841058a3d3b3eda60",
+    "pools": [
+      {
+        "internal_api": "openblas",
+        "version": "0.3.30",
+        "architecture": "SkylakeX",
+        "threading_layer": "pthreads"
+      },
+      {
+        "internal_api": "openblas",
+        "version": "0.3.31.dev",
+        "architecture": "SkylakeX",
+        "threading_layer": "pthreads"
+      },
+      {
+        "internal_api": "openmp",
+        "version": null,
+        "architecture": null,
+        "threading_layer": null
+      },
+      {
+        "internal_api": "openmp",
+        "version": null,
+        "architecture": null,
+        "threading_layer": null
+      }
+    ]
+  },
+  "limitations": [
+    "Only seen-group identity probes; no causal reliance claim.",
+    "Only max_iter changes from 150 to 1000; early stopping on training loss may terminate earlier.",
+    "Fixed initialization 42; historical predictions are read, not refitted.",
+    "Five overlapping splits are descriptive, not independent replicates."
+  ]
+}
