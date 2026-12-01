@@ -102,7 +102,11 @@ Repeated seeds share examples and are not independent replications. Bootstrap in
 
 ## Reproducibility and availability
 
-The v1.0 materials constitute a reproduction candidate with historical notebooks, aggregate results and verification utilities. A fresh-environment end-to-end run has not been verified. Some analyses require authorized local archives that are not distributed here. Historical figure numbering may differ from the final manuscript.
+This repository provides the research code, experimental notebooks, aggregate results, scientific figures, and verification utilities accompanying the manuscript.
+
+The archived materials document the reported experimental configurations and support selected aggregate checks and figure regeneration. Complete reproduction of the training pipeline requires authorized access to the original datasets, pretrained encoder checkpoints, and intermediate experimental artifacts.
+
+Full end-to-end reproduction in a fresh computational environment has not yet been independently verified.
 
 ## Citation
 
